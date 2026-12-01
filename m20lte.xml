@@ -28,5 +28,5 @@
     <project name="android_hardware_samsung_slsi_scsc_wifibt_wifi_hal"            path="hardware/samsung_slsi/scsc_wifibt/wifi_hal"            remote="los-20" />
     <project name="android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib"  path="hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib"  remote="los-20" />
 
-    <project name="android_hardware_lineage_interfaces"                           path="hardware/lineage/interfaces"                           remote="los-20.0" />
+    <!-- <project name="android_hardware_lineage_interfaces"                       path="hardware/lineage/interfaces"                           remote="los-20.0" /> -->
 </manifest>
