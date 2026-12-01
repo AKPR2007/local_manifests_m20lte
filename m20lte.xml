@@ -15,7 +15,7 @@
     
     <!--Vendors Tree-->
     <project name="proprietary_vendor_samsung_m20lte"               path="vendor/samsung/m20lte"                remote="samarv" />
-    <!-- <project name="proprietary_vendor_samsung_universal7904-common" path="vendor/samsung/universal7904-common"  remote="samarv" /> -->
+    <project name="proprietary_vendor_samsung_universal7904-common" path="vendor/samsung/universal7904-common"  remote="samarv" />
 
     <!--Remove Duplicates-->
     <!-- <remove-project path="hardware/samsung/nfc" /> -->
