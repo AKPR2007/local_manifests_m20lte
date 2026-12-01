@@ -21,12 +21,12 @@
     <!-- <remove-project path="hardware/samsung/nfc" /> -->
     
     <!--Hardware dependencies-->    
-    <project name="android_hardware_samsung"                                      path="hardware/samsung"                                      remote="los" />
+    <project name="android_hardware_samsung"                                      path="hardware/samsung"                                      remote="los-20" />
     <!-- <project name="android_hardware_samsung_nfc"                             path="hardware/samsung/nfc"                                  remote="los-21" /> -->
-    <project name="android_device_samsung_slsi_sepolicy"                          path="device/samsung_slsi/sepolicy"                          remote="los" />
-    <project name="android_hardware_samsung_slsi_libbt"                           path="hardware/samsung_slsi/libbt"                           remote="los" />
-    <project name="android_hardware_samsung_slsi_scsc_wifibt_wifi_hal"            path="hardware/samsung_slsi/scsc_wifibt/wifi_hal"            remote="los" />
-    <project name="android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib"  path="hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib"  remote="los" />
+    <project name="android_device_samsung_slsi_sepolicy"                          path="device/samsung_slsi/sepolicy"                          remote="los-20" />
+    <project name="android_hardware_samsung_slsi_libbt"                           path="hardware/samsung_slsi/libbt"                           remote="los-20" />
+    <project name="android_hardware_samsung_slsi_scsc_wifibt_wifi_hal"            path="hardware/samsung_slsi/scsc_wifibt/wifi_hal"            remote="los-20" />
+    <project name="android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib"  path="hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib"  remote="los-20" />
 
-    <project name="android_hardware_lineage_interfaces"                           path="hardware/lineage/interfaces"                           remote="los" />
+    <project name="android_hardware_lineage_interfaces"                           path="hardware/lineage/interfaces"                           remote="los-20.0" />
 </manifest>
