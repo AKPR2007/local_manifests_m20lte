@@ -4,10 +4,10 @@
     <remote name="los"            fetch="https://github.com/LineageOS"           revision="lineage-20" />
     <remote name="los-19"         fetch="https://github.com/LineageOS"           revision="lineage-19.1" />
     <remote name="samarv"         fetch="https://github.com/SamarV-121"          revision="lineage-20" />
-    <remote name="akpr"           fetch="https://github.com/AKPR2007"            revision="FILL" />
+    <remote name="akpr"           fetch="https://github.com/AKPR2007"            revision="lineage-20" />
 
     <!--Devices Trees-->
-    <project name="android_device_samsung_m20lte"                   path="device/samsung/m20lte"                remote="samarv" />
+    <project name="arrow_android_device_samsung_m20lte"             path="device/samsung/m20lte"                remote="akpr" />
     <project name="android_device_samsung_universal7904-common"     path="device/samsung/universal7904-common"  remote="samarv" />
 
     <!--Kernel Tree-->
